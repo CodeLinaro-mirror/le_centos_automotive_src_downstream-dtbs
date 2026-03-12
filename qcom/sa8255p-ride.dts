@@ -224,14 +224,16 @@
 
 &i2c11 {
 	clock-frequency = <400000>;
-	power-domains = <&scmi9_pd 11>;
+	power-domains = <&scmi9_pd 11>, <&scmi9_dvfs 11>;
+	power-domain-names = "power", "perf";
 
 	status = "okay";
 };
 
 &i2c18 {
 	clock-frequency = <400000>;
-	power-domains = <&scmi9_pd 18>;
+	power-domains = <&scmi9_pd 18>, <&scmi9_dvfs 18>;
+	power-domain-names = "power", "perf";
 
 	status = "okay";
 };
